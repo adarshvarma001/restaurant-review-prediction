@@ -1,0 +1,21 @@
+# Python
+Backend/venv/
+Backend/__pycache__/
+Backend/**/*.pyc
+
+# Node
+Frontend/frontend/node_modules/
+
+# Environment files
+.env
+*.env
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
